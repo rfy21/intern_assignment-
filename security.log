@@ -1,0 +1,7 @@
+{"level":"info","message":"Application started on port 3000"}
+{"level":"info","message":"User registered: test@example.com"}
+{"level":"warn","message":"Failed registration attempt: Invalid email not-an-email"}
+{"level":"info","message":"User registered: intern@test.com"}
+{"level":"info","message":"User logged in: intern@test.com"}
+{"level":"info","message":"User registered: intern@test.com"}
+{"level":"warn","message":"Failed registration attempt: Invalid email <script>alert(1)</script>"}
